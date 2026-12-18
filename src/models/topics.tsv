@@ -1,0 +1,77 @@
+topic	title	match	description
+cloud	Cloud computing	cloud computing|cloud technology|cloud infrastructure|cloud software	Cloud computing software as a service, cloud data platforms, networking and infrastructure services.
+cyber	Cybersecurity	cyber ?security|cyber defense|cyber threats|cyber protection|digital security	Providers of cybersecurity products, endpoint protection, network security, authentication and threat detection.
+ai	Artificial intelligence	artificial intelligence|generative ai|ai technology|ai infrastructure|ai hardware|^ai | ai etf	Companies developing artificial intelligence software, machine learning services, data center computing or accelerators.
+robotics	Robotics and automation	robotics|automation &|automation and|industrial automation	Industrial automation, robots, machine vision, factory control equipment and robotic systems.
+chips	Semiconductors	semiconductor|chipmakers|chip makers	Semiconductor firms designing or manufacturing integrated circuits, processors, memory and wafer fabrication equipment.
+software	Software	software	Application, enterprise and infrastructure software vendors selling subscription licenses or hosted applications.
+net	Internet services	internet|online services|web economy	Internet platforms, online content, web-based applications, e-commerce marketplaces and digital services.
+ecommerce	Online retail	e.?commerce|online retail	E-commerce merchants, internet marketplaces, online stores and digital consumer retail platforms.
+games	Video games	video gam|gaming & esports|esports|e.sports|gaming and esports	Video game software, interactive entertainment, consoles, game publishing, gaming hardware and esports.
+vr	Virtual reality	metaverse|virtual reality|augmented reality	Immersive experiences, virtual reality devices, augmented reality, simulations and digital worlds.
+stream	Streaming and media	streaming|entertainment|media etf|media services	Media publishers, film studios, television, entertainment production, subscription streaming and music distribution.
+social	Social media	social media	Social networks, digital advertising platforms, user-generated content, creator communities and messaging services.
+data	Data infrastructure	data center|data infrastructure|digital infrastructure	Data center infrastructure, server systems, switches, chips, racks, high speed connections, power and cooling.
+communications	Telecommunications	telecommunications|telecom\b|communication services|5g	Wireless networks, broadband, telephone services, cellular infrastructure, communications equipment and mobile carriers.
+network	Networking equipment	networking|network equipment	Networking equipment, switches, routers, optical components and connectivity technology for enterprise and telecom customers.
+digitalpay	Digital payments	digital payments|mobile payments|payment processing	Electronic payments providers, card processing, merchant acquiring, digital wallets and payment transaction infrastructure.
+fintech	Financial technology	fintech|financial technology	Technology providers for banking, digital transactions, payments, financial platforms, lending software and financial data.
+blockchain	Blockchain	blockchain|digital assets|crypto industry|crypto innovators	Companies engaged in digital asset exchanges, cryptocurrency mining, blockchain networks, custody or computing hardware.
+autos	Automobiles	automotive|automobiles|global auto|auto industry	Automobile manufacturing, vehicle parts, automotive systems and aftermarket components.
+electric	Electric vehicles	electric vehicle|autonomous vehicle|autonomous driving|autonomous technology|future mobility	Electric vehicles, batteries, vehicle electrification, autonomous driving and advanced driver assistance components.
+battery	Batteries and materials	lithium|battery|batteries	Lithium mining, battery materials, energy storage equipment, rechargeable cells and battery manufacturing.
+energy	Clean energy	clean energy|renewable energy|green energy|alternative energy|clean power|clean tech|cleantech	Equipment, development or generation of renewable power from wind, solar, hydro and energy storage.
+solar	Solar power	solar	Solar photovoltaic modules, inverters, sunlight conversion, solar energy installation and project development.
+wind	Wind power	wind energy|wind power	Wind turbine manufacturers, wind power installations and renewable electricity from wind farms.
+nuclear	Nuclear energy	nuclear|uranium	Nuclear reactor components, uranium mining, nuclear fuel and nuclear power generation.
+hydrogen	Hydrogen	hydrogen|fuel cell	Hydrogen production, fuel cells, electrolyzers, fuel distribution and hydrogen storage equipment.
+grid	Power grid	electrification|smart grid|power grid|electric grid|electricity infrastructure	Power transmission, electrical distribution systems, grid automation, high-voltage components and electricity infrastructure.
+power	Utilities	utilit(y|ies)	Providers of essential services such as regulated electric distribution, power generation, natural gas and water utilities.
+water	Water	water	Companies in drinking water, wastewater treatment, filtration, municipal water infrastructure and fluid control.
+oilgas	Oil and gas production	exploration (and|&) production|oil (and|&) gas exploration|oil (and|&) gas producers|energy exploration	Exploration and production of crude oil, natural gas liquids and natural gas from wells and reserves.
+field	Oilfield services	oil services|oilfield|oil (and|&) gas equipment|energy services|oil (and|&) gas services	Oilfield service companies providing drilling equipment, well construction, completions, pumps or production support.
+midstream	Energy pipelines	midstream|energy infrastructure|pipeline	Energy transportation and storage, crude pipelines, gas gathering and processing, terminals, refined product logistics.
+refining	Refining	refiner|refining	Refineries processing crude oil into gasoline, diesel, jet fuel and other petroleum products.
+metals	Metals and mining	metals|miners|mining|rare earth|critical materials	Mining companies extracting ores and producers refining or processing industrial or precious metals.
+copper	Copper	copper	Copper mining, refining, smelting, copper concentrate and copper products.
+steel	Steel	steel	Steel production, rolled steel products, metals mills, iron ore or scrap steel processing.
+gold	Gold mining	gold miner|gold mining|gold (and|&) precious|gold producers	Exploration for precious metals, gold mining, bullion production, gold refining and mine royalties.
+chemicals	Chemicals	chemicals	Chemical manufacturing, specialty additives, industrial chemicals, polymers and materials science.
+materials	Basic materials	materials sector|basic materials|materials etf	Producers of metals, chemicals, packaging, forest products, raw materials and construction aggregates.
+infrastructure	Infrastructure	infrastructure	Builders and operators of infrastructure for utilities, transportation, communications and civil works.
+industrial	Industrial companies	industrials\b|industrial sector|industrial companies|industrial etf	Industrial machinery, electrical products, capital goods, aerospace, logistics and business equipment.
+defense	Aerospace and defense	aerospace|defense|defence|military|security and defense	Aircraft, aerospace components, defense systems, avionics, space equipment and contractors serving government customers.
+space	Space technology	space exploration|space economy|space innovation|space technology|satellite	Space launch, satellites, satellite communication services, orbital equipment and spacecraft engineering.
+transport	Transportation	transportation|logistics|freight	Freight, trucking, railroads, shipping, airlines, distribution networks and logistics operations.
+air	Airlines	airlines|airline industry|jets etf	Commercial airlines carrying passengers or cargo, airline operations and related aviation services.
+shipping	Shipping	shipping|marine transport	Marine shipping operators serving dry bulk, container, oil tanker or seaborne cargo markets.
+builders	Home construction	homebuild|home build|home construction|housing etf|housing industry	Builders of residential homes and housing suppliers selling building products, home improvement materials or fixtures.
+construction	Construction and engineering	construction|engineering|building products	Infrastructure contractors, engineering design, construction materials, building products and heavy equipment.
+food	Food and beverage	food|beverage|nutrition	Manufacturers and distributors of packaged food, snacks, drinks, ingredients and beverages for consumers.
+farm	Agriculture	agribusiness|agriculture|agricultural|farming	Agricultural equipment, seed, crop inputs, fertilizers, grain processing and farming products.
+retail	Retail	retail	Retailers operating stores or online channels for consumer goods, home improvement, apparel and groceries.
+restaurants	Restaurants	restaurant|eating out	Operators of restaurants, quick service chains, franchises, fast food or dining concepts.
+leisure	Travel and leisure	leisure|travel|tourism|hotel	Travel agencies, hotel operators, cruise lines, leisure activities, lodging and vacation services.
+betting	Casinos and betting	gambling|betting|casino	Casinos, gaming machines, sportsbooks, online betting and wagering technology.
+staples	Consumer staples	consumer staples	Household goods, packaged foods, grocery retail, personal care and daily consumer necessities.
+discretionary	Consumer discretionary	consumer discretionary|consumer cyclic	Consumer brands, specialty retail, apparel, travel, automobiles and discretionary spending services.
+biotech	Biotechnology	biotech|bio.tech	Biotechnology companies developing novel therapies, biologic medicines and clinical drug candidates.
+pharma	Pharmaceuticals	pharmaceut|pharma\b	Pharmaceutical companies researching, manufacturing and commercializing prescription drugs, medicines and treatments.
+genomics	Genomics	genom|gene editing|genetic|dna technology	Genetic testing, sequencing instruments, molecular diagnostics, gene editing and gene therapies.
+cancer	Cancer treatments	oncology|cancer	Developers of oncology drugs, cancer diagnostics, tumor therapies and cancer treatment platforms.
+devices	Medical devices	medical devices|health ?care equipment|medical equipment	Medical devices, surgical instruments, diagnostic tools, implantable devices, and hospital equipment.
+providers	Healthcare providers	health ?care providers|health ?care services|hospitals	Healthcare providers, hospitals, outpatient clinics, managed care, health plans and medical services.
+digitalhealth	Digital health	telemedicine|digital health|telehealth|health tech|health ?care technology	Digital health software for remote consultations, telehealth, health information systems or virtual patient care.
+wellness	Health and fitness	health (and|&) fitness|wellness|fitness	Exercise equipment, health clubs, personal wellness and fitness products.
+life	Life sciences	life sciences|life science tools	Life science instruments, analytical tools, diagnostics, drug development and research services for laboratories.
+technology	Technology	technology sector|information technology|technology etf	Information technology companies developing software, computers, electronic hardware, semiconductors and technology services.
+medical	Healthcare	health ?care etf|health ?care sector	Healthcare equipment, pharmaceuticals, biotechnology, medical services, life science tools and health systems.
+resilience	Supply chains	supply chain|reshoring|onshoring	Industrial manufacturers, logistics, automation and factories supporting domestic supply chains and reshoring.
+disruption	Innovation	disruptive innovation|innovative technology|innovation etf	Innovative technology in computing, robotics, biotechnology, connected services, automation or energy systems.
+print	3D printing	3d printing|additive manufacturing	3D printers, additive manufacturing, specialty materials and digital production for fabrication.
+quantum	Quantum computing	quantum computing|quantum etf	Quantum processors, quantum software, computing hardware, advanced semiconductors and physics-based computing.
+climate	Climate solutions	climate solutions|climate technology|carbon transition|decarbonization	Products enabling emissions reduction, energy efficiency, electrification, clean power and carbon capture.
+waste	Waste management	waste management|circular economy|recycling	Solid waste collection, landfill management, recycling services, recycled materials and resource recovery.
+sports	Sports	sports etf|sports industry	Professional sports, athletic events, sports media, sports equipment or sports entertainment.
+farmingtech	Timber	timber|forestry|forest products	Forest land, timber harvesting, lumber, wood processing and paper products.
+
